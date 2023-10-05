@@ -6,4 +6,5 @@ Welcome to the layout-in-css wiki!
 
 ![20231005_223829](https://github.com/Shannafdnd/layout-in-css/assets/144009693/e34ffad2-9427-4c29-87b6-3113936809f2)
 
+Hieronder de huiswerk schets van de beter methode. 
 ![20231005_223829](https://github.com/Shannafdnd/layout-in-css/assets/144009693/ade8f7b5-70ac-4d8b-86f5-8e00f058082d)
